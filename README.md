@@ -7,8 +7,7 @@
 **Date & Platform:** 26 October 2026 (Monday), 2:00 PM – 4:00 PM, Cisco Webex
 
 ## Deliverable & Poster Preview
-- **Poster Preview:** `[Insert relative image link, e.g., ![Industry Talk 1 Poster](./poster.png)]`
-- **Poster File (A4):** `[./Assignment2_Poster.pdf]`
+- **Poster Preview:** ![Industry Talk 1 Poster](./poster.jpg)
   
 ## Executive Summary
 This poster synthesizes TIS Webinar – Industry Talk 1 (From Developer to CEO: The Perfect Blend of Technology and Business), delivered by Assoc. Prof. Dr. Hj. Mohamad Hafis Izran bin Ishak (CEO, AR Mechatronics PLT) on 26 October 2026. The talk highlights that technical mastery alone rarely sustains long-term organizational impact; lasting value emerges when software and engineering decisions are anchored in customer needs, commercial viability, and adaptive leadership. Our team summarizes the core points of the session and reflects on how computing professionals can bridge engineering execution with business strategy.
